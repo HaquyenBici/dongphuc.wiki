@@ -1,4 +1,4 @@
-May đồng phục cho công ty mang lại rất nhiều lợi ích, đó cũng là lí do mà nhiều đơn vị in may đồng phục công ty tại Đà Nẵng đã xuất hiện. Đọc ngay những thông tin chia sẻ ở đây để có thêm kiến thức hữu ích cho mình bạn nhé!
+May đồng phục cho công ty mang lại rất nhiều lợi ích, đó cũng là lí do mà nhiều [đơn vị in may đồng phục công ty tại đà nẵng](https://github.com/HaquyenBici/dongphuc/wiki/%C4%90%C6%A1n-V%E1%BB%8B-May-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-C%C3%B4ng-Ty-T%E1%BA%A1i-%C4%90%C3%A0-N%E1%BA%B5ng) đã xuất hiện. Đọc ngay những thông tin chia sẻ ở đây để có thêm kiến thức hữu ích cho mình bạn nhé!
 
 Áo thun đồng phục công ty thông thường sẽ có có loại chính: 
 
@@ -56,8 +56,8 @@ Tùy thuộc vào mục đích sử dụng, có những loại đồng phục c�
 ## Vì sao nên chọn làm đồng phục công ty tại đồng phục BiCi?
 Sau đây là 05 ưu điểm vượt trội giúp đồng phục công ty trở thành một loại hình đồng phục được yêu thích bậc nhất hiện nay:
 
-Đồng phục công ty giúp hình ảnh của doanh nghiệp trở nên ấn tượng hơn trong mắt khách hàng tiềm năng
-Mặc áo đồng phục giúp nhân viên gắn kết hơn trong cùng một màu cờ sắc áo
-Đồng phục công ty thể hiện được tính chuyên nghiệp của một đơn vị, nâng vị thế của doanh nghiệp
-Nội dung in trên áo công ty giúp truyền tải những thông điệp mà doanh nghiệp muốn hướng tới khách hàng
-Đồng phục công ty là một trong những sản phẩm truyền thông có chi phí rẻ nhất, giúp tiết kiệm chi phí
+* Đồng phục công ty giúp hình ảnh của doanh nghiệp trở nên ấn tượng hơn trong mắt khách hàng tiềm năng
+* Mặc áo đồng phục giúp nhân viên gắn kết hơn trong cùng một màu cờ sắc áo
+* Đồng phục công ty thể hiện được tính chuyên nghiệp của một đơn vị, nâng vị thế của doanh nghiệp
+* Nội dung in trên áo công ty giúp truyền tải những thông điệp mà doanh nghiệp muốn hướng tới khách hàng
+* Đồng phục công ty là một trong những sản phẩm truyền thông có chi phí rẻ nhất, giúp tiết kiệm chi phí
