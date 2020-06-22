@@ -1,4 +1,4 @@
-Họp lớp là buổi gặp mặt ai cũng mong đợi và trân trọng, bởi thời gian trôi qua chúng ta mới nhận ra rằng quãng thời gian ngồi học cùng nhau là kỷ niệm đáng trân quý của mỗi người. Trong buổi gặp mặt đó, không thể thiếu đi những chiếc áo thun đồng phục họp lớp. Hãy đọc ngay bài viết dưới đây để có thêm thông tin hữu ích cho mình nhé!
+Họp lớp là buổi gặp mặt ai cũng mong đợi và trân trọng, bởi thời gian trôi qua chúng ta mới nhận ra rằng quãng thời gian ngồi học cùng nhau là kỷ niệm đáng trân quý của mỗi người. Trong buổi gặp mặt đó, không thể thiếu đi những chiếc [áo thun đồng phục họp lớp](https://github.com/HaquyenBici/dongphuc/wiki/%C3%81o-Thun-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-H%E1%BB%8Dp-L%E1%BB%9Bp-Cho-Ng%C3%A0y-G%E1%BA%B7p-M%E1%BA%B7t). Hãy đọc ngay bài viết dưới đây để có thêm thông tin hữu ích cho mình nhé!
 
 Áo họp lớp dành cho nhiều lứa tuổi khác nhau; sử dụng trong các sự kiện gặp mặt của một tập thể đã từng một thời gắn bó trong cùng một mái trường. Đó có thể là cấp một, cấp hai, cấp ba, cao đẳng, đại học hay một khóa nghiệp vụ nào đó...
 
