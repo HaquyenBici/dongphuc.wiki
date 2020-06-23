@@ -1,4 +1,4 @@
-Những năm gần đây, phong trào áo nhóm đồng phục đang rộ lên và trở thành một trào lưu mới trong giới trẻ và nhất là trong nhóm học sinh, sinh viên và các Team Buiding, nhóm đi phượt, nhóm du lịch. Cùng tìm hiểu chi tiết hơn về xu hướng này bạn nhé!
+Những năm gần đây, [phong trào áo nhóm đồng phục](https://github.com/HaquyenBici/dongphuc/wiki/Phong-Tr%C3%A0o-%C3%81o-Nh%C3%B3m-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c) đang rộ lên và trở thành một trào lưu mới trong giới trẻ và nhất là trong nhóm học sinh, sinh viên và các Team Buiding, nhóm đi phượt, nhóm du lịch. Cùng tìm hiểu chi tiết hơn về xu hướng này bạn nhé!
 
 ## Sử dụng đồng phục nhóm để làm gì?
 Đồng phục nhóm được sử dụng với nhiều mục đích khác nhau tùy thuộc vào nhu cầu của từng người. Trong đó, chúng ta có thể nhắc đến một số mục đích sử dụng chính như sau:
