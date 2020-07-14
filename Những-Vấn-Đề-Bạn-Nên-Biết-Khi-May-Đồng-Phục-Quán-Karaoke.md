@@ -1,4 +1,4 @@
-Nhu cầu may đồng phục quán karaoke ngày nay rất phổ biến. Cùng đọc ngay những chia sẻ dưới đây để có thêm thông tin hữu ích cho mình bạn nhé!
+Nhu cầu [may đồng phục quán karaoke](https://github.com/HaquyenBici/dongphuc/wiki/Nh%E1%BB%AFng-V%E1%BA%A5n-%C4%90%E1%BB%81-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-Khi-May-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Qu%C3%A1n-Karaoke) ngày nay rất phổ biến. Cùng đọc ngay những chia sẻ dưới đây để có thêm thông tin hữu ích cho mình bạn nhé!
 
 ## Lựa Chọn Đồng Phục Quán Karaoke Cần Chú Ý Gì?
 ### Chọn lựa áo đồng phục quán karaoke đẹp thì phải tìm một đội ngũ thiết kế giỏi
