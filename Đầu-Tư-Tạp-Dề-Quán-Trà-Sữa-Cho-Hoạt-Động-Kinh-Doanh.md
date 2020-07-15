@@ -1,4 +1,4 @@
-Bạn đang kinh doanh quán trà sữa và băn khoăn không biết có nên đầu tư đồng phục tạp dề quán trà sữa hay không. Hãy đọc những chia sẻ dưới đây để có thể giải đáp cho thắc mắc của mình nhé!
+Bạn đang kinh doanh quán trà sữa và băn khoăn không biết có nên đầu tư đồng phục [tạp dề quán trà sữa](https://github.com/HaquyenBici/dongphuc/wiki/%C4%90%E1%BA%A7u-T%C6%B0-T%E1%BA%A1p-D%E1%BB%81-Qu%C3%A1n-Tr%C3%A0-S%E1%BB%AFa-Cho-Ho%E1%BA%A1t-%C4%90%E1%BB%99ng-Kinh-Doanh) hay không. Hãy đọc những chia sẻ dưới đây để có thể giải đáp cho thắc mắc của mình nhé!
 
 ## May Tạp Dề Quán Trà Sữa Có Quan Trọng
 Tạp dề đồng phục nói chung giúp tạo nên phong cách chuyên nghiệp và bảo vệ người mặc trong công việc. May tạp dề quán trà sữa sẽ mang lại những lợi ích cho thương hiệu như:
