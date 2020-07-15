@@ -1,4 +1,4 @@
-Đồng phục kỷ yếu góp phần làm cho buổi chụp hình kỷ yếu của tập thể bạn trở nên có màu sắc và phong cách hơn. Vậy nên hãy lựa chọn những trang phục phù hợp cho buổi chụp hình của mình nhé!
+[Đồng phục kỷ yếu](https://github.com/HaquyenBici/dongphuc/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-V%E1%BB%81-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-K%E1%BB%B7-Y%E1%BA%BFu) góp phần làm cho buổi chụp hình kỷ yếu của tập thể bạn trở nên có màu sắc và phong cách hơn. Vậy nên hãy lựa chọn những trang phục phù hợp cho buổi chụp hình của mình nhé!
 
 ## Các Loại Đồng Phụp Chụp Kỷ Yếu Phổ Biến Nhất
 ✓ Trào lưu kỷ yếu xuất hiện và ngày càng trở nên quen thuộc với tất cả mọi người. Đây là một hình thức giúp lưu giữ tất cả những kỷ niệm, những giây phút tươi đẹp hay những khoảnh khắc đáng nhớ thông qua những bức hình.
